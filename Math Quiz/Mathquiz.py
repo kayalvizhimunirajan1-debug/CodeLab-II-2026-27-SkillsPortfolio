@@ -10,7 +10,6 @@ font_path = os.path.join(base_dir, "UnifrakturCook-Bold.ttf")
 
 if os.path.exists(font_path):
     ctypes.windll.gdi32.AddFontResourceExW(font_path, 0x10, 0)
-
 CUSTOM_FONT = "UnifrakturCook"
 score = 0
 question = 0
@@ -31,7 +30,6 @@ frames = []
 for frame in ImageSequence.Iterator(gif):
     img = frame.convert("RGBA").resize((750, 500))
     frames.append(ImageTk.PhotoImage(img))
-
 bg_label = tk.Label(root)
 bg_label.place(x=0, y=0, relwidth=1, relheight=1)
 
@@ -53,7 +51,6 @@ def create_card():
     border_label = tk.Label(card, image=card_border_photo, bg="white", bd=0)
     border_label.place(x=0, y=0, relwidth=1, relheight=1)
     return card
-
 level = tk.StringVar()
 
 # Display menu
