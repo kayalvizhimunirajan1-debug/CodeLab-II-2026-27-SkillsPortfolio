@@ -23,7 +23,7 @@ CREAM = "#FFF6E0"
 
 # Set up the main application window
 root = tk.Tk()
-root.title("Minnie's Comedy Theatre")
+root.title("Millie's Comedy Theatre")
 root.geometry(f"{WIDTH}x{HEIGHT}")
 root.resizable(False, False)
 
@@ -49,12 +49,12 @@ CENTER_X = WIDTH // 2
 
 canvas.create_text(
     CENTER_X, 138,
-    text="Welcome to Minnie's Theatre",
+    text="Welcome to Millie's Theatre!!!",
     font=(FONT, 23, "bold"), fill=MAROON, width=480, justify="center")
 
 setup_txt = canvas.create_text(
     CENTER_X, 198,
-    text='Click "Minnie tell me a Joke" to begin!',
+    text='Click "Millie tell me a Joke" to begin!',
     font=(FONT, 24), fill=ESPRESSO, width=460, justify="center")
 
 punch_txt = canvas.create_text(
@@ -80,7 +80,7 @@ def show_punchline():
 
 # Main gold button centered below the joke text
 main_btn = tk.Button(
-    root, text="Minnie tell me a Joke", font=(FONT, 14),
+    root, text="Millie tell me a Joke", font=(FONT, 14),
     bg=GOLD, fg=ESPRESSO, activebackground=GOLD_HOVER, activeforeground=ESPRESSO,
     relief="flat", padx=24, pady=1, cursor="hand2", command=tell_joke
 )
